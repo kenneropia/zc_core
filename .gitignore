@@ -1,7 +1,5 @@
-.env
 todolist/
 views/
-.vscode
 .idea
 files
 contact_test.go
@@ -11,3 +9,9 @@ __debug_bin.exe
 scratchpad.md
 .testenv
 gin-bin.exe
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
